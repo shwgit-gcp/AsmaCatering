@@ -8,6 +8,16 @@
         <Menu></Menu></title>
     <meta name="description"
           content="Asma Catering offers authentic Pakistani, Indian and Chinese Halal-certified food for parties in Brampton, Mississauga, Milton, Oakville, Toronto and the GTHA. Order via WhatsApp, Phone call or text."/>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon/favicon-48x48.png"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png"/>
+    <link rel="manifest" href="/favicon/site.webmanifest"/>
+    <meta name="theme-color" content="#1a6b2e"/>
+
     <!-- Fonts & Icons -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -543,13 +553,14 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 70px;
-        align-items: center;
+        align-items: start;
         max-width: 1100px;
         margin: 0 auto;
     }
 
     .about-imgs {
-        position: relative;
+        position: sticky;
+        top: 110px;
     }
 
     .about-main-img {
@@ -590,6 +601,37 @@
         line-height: 1.85;
         margin-bottom: 16px;
         font-size: 1.05rem;
+    }
+
+    .about-subhead {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.25rem;
+        font-weight: 800;
+        color: var(--green);
+        margin: 30px 0 14px;
+    }
+
+    .about-list {
+        list-style: none;
+        margin: 0 0 8px;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        line-height: 1.6;
+        font-size: 1rem;
+    }
+
+    .about-list li i {
+        color: var(--green);
+        margin-top: 4px;
+        flex-shrink: 0;
     }
 
     .about-features {
@@ -1510,6 +1552,10 @@
             grid-template-columns: 1fr;
         }
 
+        .about-imgs {
+            position: static;
+        }
+
         .about-badge-img {
             display: none;
         }
@@ -1661,40 +1707,35 @@
             <p class="section-label">Our Story</p>
             <h2 class="section-header">Asma Catering – Taste of Home Made with Love</h2>
             <div class="section-divider" style="width:100%; height:5px; background:#4e37d4; margin:0 0 24px;"></div>
-            Asma Catering founded in 2018, that bring the best flavour and delicious food, traditional flavours of
-            Karachi.</p>
-            <p class="section-label">Authentic Flavours to Your Table</p>
-            At Asma Catering, we proudly serve Brampton, Mississauga, Milton, Oakville and the Greater Toronto Area with
-            authentic, home-style Halal Pakistani, Indian, and Chinese cuisine. Our passion is bringing families and
-            friends together through delicious food, traditional flavours, and memorable dining experiences.
-            We prepare every dish with fresh, high-quality, Halal-certified ingredients, combining traditional recipes
-            passed down through generations with a commitment to quality, taste, and customer satisfaction.</p>
-            <p class="section-label">Catering Services</p>
-            Whether you are hosting a small family gathering or planning a large celebration, Asma Catering offers
-            delicious food and catering solutions for every occasion.
-            • Family Gatherings: Delicious meals for birthdays, anniversaries, and family celebrations.
-            • Corporate Catering: Fresh and flavourful food for business meetings and corporate events.
-            • Community Events: Catering for religious gatherings, celebrations, and special occasions.
-            • Small Events: Catering for small parties for families and friends gathering.</p>
-            <p class="section-label">Food Quality Freshness & Authentic Taste</p>
-            We believe great food starts with great ingredients. Our commitment is to provide delicious, hygienically
-            prepared meals with authentic flavours that remind you of home.
-            From traditional Pakistani biryani and rich curries to popular Indian dishes and flavourful Chinese
-            favourites, our menu offers something for everyone who appreciates good food.</p>
-            <p class="section-label">Why Choose Asma Catering?</p>
-            • Authentic Pakistani, Indian, and Chinese cuisine.
-            • Halal-certified ingredients.
-            • Freshly prepared meals with traditional recipes.
-            • Catering for small and large events.
-            • Serving Brampton, Mississauga, Milton, Oakville and the Greater Toronto Area.
-            • Dedicated to quality, taste, and customer satisfaction.
-            <p class="section-label">Bringing People Together Through Food</p>
-            At Asma Catering, food is more than just a meal — it is about family, tradition, hospitality, and
-            togetherness. Whether you are celebrating a special occasion or simply enjoying a delicious home-style meal,
-            we are here to make every experience memorable.</p>
-            Contact us today to discuss your catering needs and discover the delicious flavours of authentic Halal
-            cuisine.
-            </strong>.</p>
+            <p>Asma Catering was founded in 2018, bringing the best flavours and traditional taste of Karachi to
+                your table.</p>
+            <p>We proudly serve Brampton, Mississauga, Milton, Oakville and the Greater Toronto Area with authentic,
+                home-style Halal Pakistani, Indian, and Chinese cuisine — prepared with fresh, high-quality,
+                Halal-certified ingredients and recipes passed down through generations.</p>
+
+            <h3 class="about-subhead">Catering Services</h3>
+            <ul class="about-list">
+                <li><i class="fas fa-check-circle"></i> Family Gatherings — birthdays, anniversaries &amp; family
+                    celebrations</li>
+                <li><i class="fas fa-check-circle"></i> Corporate Catering — business meetings &amp; corporate events
+                </li>
+                <li><i class="fas fa-check-circle"></i> Community Events — religious gatherings &amp; special
+                    occasions</li>
+                <li><i class="fas fa-check-circle"></i> Small Events — family &amp; friends gatherings</li>
+            </ul>
+
+            <h3 class="about-subhead">Why Choose Asma Catering?</h3>
+            <ul class="about-list">
+                <li><i class="fas fa-check-circle"></i> Authentic Pakistani, Indian &amp; Chinese cuisine</li>
+                <li><i class="fas fa-check-circle"></i> Halal-certified ingredients</li>
+                <li><i class="fas fa-check-circle"></i> Freshly prepared meals with traditional recipes</li>
+                <li><i class="fas fa-check-circle"></i> Catering for small and large events</li>
+                <li><i class="fas fa-check-circle"></i> Dedicated to quality, taste &amp; customer satisfaction</li>
+            </ul>
+
+            <p>At Asma Catering, food is more than just a meal — it's about family, tradition, hospitality, and
+                togetherness. Contact us today to discuss your catering needs and discover the delicious flavours of
+                authentic Halal cuisine.</p>
             <div class="about-features">
                 <div class="feature-chip"><i class="fas fa-certificate"></i> 100% Halal</div>
                 <div class="feature-chip"><i class="fas fa-truck"></i> Free Delivery - See the detail below*</div>
